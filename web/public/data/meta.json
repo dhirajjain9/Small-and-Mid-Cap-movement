@@ -15,9 +15,9 @@
     "No recent trades": 296
   },
   "bse_master_file": false,
-  "with_mcap": 5645,
-  "with_pe": 3827,
-  "with_revenue": 4808,
+  "with_mcap": 5652,
+  "with_pe": 3842,
+  "with_revenue": 4822,
   "eps_as_of": "2026-09-27",
   "universe": {
     "min_adtv_cr": 15.0,
