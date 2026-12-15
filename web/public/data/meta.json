@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-12-11",
-  "stocks": 5690,
+  "as_of": "2026-12-15",
+  "stocks": 5697,
   "breakouts_today": 0,
   "has_reference": true,
   "by_exchange": {
-    "NSE+BSE": 2515,
-    "BSE": 2460,
-    "NSE": 715
+    "NSE+BSE": 2519,
+    "BSE": 2462,
+    "NSE": 716
   },
   "by_status": {
-    "Active": 3692,
-    "SME": 1056,
-    "Trade-to-trade": 646,
-    "No recent trades": 296
+    "Active": 3734,
+    "SME": 1061,
+    "Trade-to-trade": 617,
+    "No recent trades": 285
   },
   "bse_master_file": false,
-  "with_mcap": 5652,
-  "with_pe": 3842,
-  "with_revenue": 4822,
+  "with_mcap": 5654,
+  "with_pe": 3841,
+  "with_revenue": 4821,
   "eps_as_of": "2026-09-27",
   "universe": {
     "min_adtv_cr": 15.0,
