@@ -16,8 +16,8 @@
   },
   "bse_master_file": false,
   "with_mcap": 5664,
-  "with_pe": 3841,
-  "with_revenue": 4821,
+  "with_pe": 3847,
+  "with_revenue": 4833,
   "eps_as_of": "2026-09-27",
   "universe": {
     "min_adtv_cr": 15.0,
